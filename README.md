@@ -1,5 +1,5 @@
 # Personal Portfolio
-
+repository link: https://github.com/hlursmanashvili-blip/PersonalPortfolio.git
 This is my personal portfolio website.
 
 ## Technologies used
